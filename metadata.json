@@ -1,0 +1,6 @@
+{
+  "name": "ScreenSolve AI",
+  "description": "AI assistant that captures screenshots, quiz problems, online exams, or code errors with one shortcut and streams instant solutions in real time.",
+  "requestFramePermissions": ["display-capture", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
